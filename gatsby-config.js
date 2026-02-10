@@ -3,7 +3,8 @@ require("dotenv").config();
 module.exports = {
   siteMetadata: {
     title: 'Andrew Dibb',
-    description: 'Andrew Dibb, a Front End Engineer from Nashville, TN, who is passionate about all things front end web.'
+    description:
+      'Andrew Dibb, a Front End Engineer from Nashville, TN, who is passionate about all things front end web.',
   },
   plugins: [
     {
@@ -21,26 +22,38 @@ module.exports = {
     'gatsby-transformer-remark',
     {
       resolve: `gatsby-source-filesystem`,
-      options:{
+      options: {
         name: `src`,
-        path: `${__dirname}/src/`
-      }
+        path: `${__dirname}/src/`,
+      },
     },
     'gatsby-plugin-offline',
     {
       resolve: 'gatsby-plugin-sass',
       options: {
         sassOptions: {
-          includePaths: ['src/styles']
-        }
+          includePaths: ['src/styles'],
+        },
       },
     },
     {
       resolve: `gatsby-plugin-s3`,
       options: {
         bucketName: process.env.S3_BUCKET_NAME,
-        acl: null
+        acl: null,
       },
-    }
+    },
+    {
+      resolve: 'gatsby-plugin-google-tagmanager',
+      options: {
+        id: 'GTM-NS45NRLG',
+
+        // optional:
+        includeInDevelopment: true, // set true if you want it on localhost
+        defaultDataLayer: { platform: 'gatsby' },
+        // dataLayerName: "dataLayer", // default
+        // routeChangeEventName: "gatsby-route-change", // plugin can push an event on navigation
+      },
+    },
   ],
 }

@@ -10,6 +10,7 @@
     "@fortawesome/react-fontawesome": "^0.2.0",
     "animate.css": "^4.1.1",
     "gatsby": "^5.0.0",
+    "gatsby-plugin-google-tagmanager": "^5.16.0",
     "gatsby-plugin-manifest": "^5.13.1",
     "gatsby-plugin-offline": "^6.13.2",
     "gatsby-plugin-s3": "^0.4.1",
@@ -32,9 +33,10 @@
     "develop": "gatsby develop",
     "format": "prettier --write '**/*.js'",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "deploy": "yarn run build && npm -n \"-r dotenv/config\" gatsby-plugin-s3 deploy"
+    "deploy": "yarn build && dotenv -e .env -- gatsby-plugin-s3 deploy"
   },
   "devDependencies": {
+    "dotenv-cli": "^11.0.0",
     "prettier": "^1.14.2"
   },
   "repository": {
