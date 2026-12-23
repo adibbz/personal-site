@@ -31,7 +31,7 @@ class IndexPage extends React.Component {
                   <div className="col content animate__animated animate__fadeIn animate__slow">
                     <div className="name">
                       <h1>Andrew Dibb</h1>
-                      <h4>Senior Front End Engineer</h4>
+                      <h4>Staff Engineer</h4>
                     </div>
                     <div
                       className={
@@ -53,10 +53,10 @@ class IndexPage extends React.Component {
                       </button>
                       <section className="text-block animate__animated animate__fadeIn">
                         <p>
-                          Hello! I’m Andrew Dibb, a senior frontend engineer
-                          based in Nashville, TN. I enjoy building thoughtful,
-                          well-crafted user interfaces and turning complex
-                          problems into clean, usable experiences. I’m a
+                          Hello! I’m Andrew Dibb, a staff engineer based in
+                          Nashville, TN. My roots are in frontend, and I work
+                          across the stack to turn complex problems into clean,
+                          usable experiences. I’m a
                           self-starter, always learning, and care a lot about
                           doing solid work with good people. Feel free to reach
                           out if you’d like to work together or just say hello.
@@ -84,10 +84,11 @@ class IndexPage extends React.Component {
                         <h4>Currently:</h4>
                         <h2>Single Inc.</h2>
                         <p>
-                          Lead frontend engineer responsible for architecting,
-                          building, and maintaining core product features.
-                          Designed structured component systems and state
-                          management patterns to support a growing product.
+                          Staff engineer leading product initiatives from
+                          requirements and technical design through rollout,
+                          across Angular and Preact frontends and Java/Spring Boot
+                          services. I also own frontend architecture and mentor
+                          other engineers.
                           <br />
                           <a
                             href="https://single.xyz"

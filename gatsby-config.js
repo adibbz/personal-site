@@ -4,7 +4,7 @@ module.exports = {
   siteMetadata: {
     title: 'Andrew Dibb',
     description:
-      'Andrew Dibb, a Front End Engineer from Nashville, TN, who is passionate about all things front end web.',
+      'Andrew Dibb, a Staff Engineer from Nashville, TN, building product-focused web applications across the stack.',
   },
   plugins: [
     {
